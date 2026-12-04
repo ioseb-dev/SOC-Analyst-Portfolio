@@ -1,0 +1,13 @@
+{
+    "email_addresses":[
+        "employee@example.org",
+        "security-alert@example.com",
+        "support@example.net"
+    ],
+    "urls":[
+        "http://example.com/account-verification"
+    ],
+    "ip_addresses":[
+        "192.0.2.10"
+    ]
+}
